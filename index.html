@@ -50,6 +50,11 @@ body {
   animation:glowPulse 1.6s ease-in-out infinite;
 }
 .ldr-logo em { color:#fff; font-style:normal; }
+.ldr-logo-img {
+  width:140px; height:auto; display:block;
+  filter:drop-shadow(0 0 40px var(--gold-glow));
+  animation:glowPulse 1.6s ease-in-out infinite;
+}
 .ldr-track {
   width:180px; height:2px;
   background:#1a1a1a; border-radius:99px; overflow:hidden;
@@ -87,8 +92,13 @@ body {
   font-size:.95rem; font-weight:900; letter-spacing:5px;
   color:var(--gold); text-decoration:none;
   text-shadow:0 0 16px rgba(212,175,55,.35);
+  display:inline-flex; align-items:center;
 }
 .nav-logo em { color:#fff; font-style:normal; }
+.nav-logo-img {
+  height:42px; width:auto; display:block;
+  filter:drop-shadow(0 0 12px rgba(212,175,55,.35));
+}
 .nav-ul {
   display:flex; gap:30px; list-style:none; align-items:center;
 }
@@ -461,6 +471,10 @@ footer {
   color:var(--gold); text-shadow:0 0 20px rgba(212,175,55,.3);
 }
 .foot-logo em { color:#fff; font-style:normal; }
+.foot-logo-img {
+  height:60px; width:auto; display:block;
+  filter:drop-shadow(0 0 16px rgba(212,175,55,.3));
+}
 .foot-links { display:flex; gap:24px; flex-wrap:wrap; justify-content:center; }
 .foot-links a {
   color:var(--muted); text-decoration:none; font-size:.8rem;
@@ -667,14 +681,14 @@ footer {
 
 <!-- Loader -->
 <div id="loader">
-  <div class="ldr-logo">GAME<em>ZONE</em></div>
+  <img src="assets/gz-logo.png" alt="Game Zone" class="ldr-logo-img">
   <div class="ldr-track"><div class="ldr-fill"></div></div>
 </div>
 
 <!-- Nav -->
 <nav id="nav">
   <div class="nav-in">
-    <a href="#" class="nav-logo">GAME<em>ZONE</em></a>
+    <a href="#" class="nav-logo" aria-label="Game Zone"><img src="assets/gz-logo.png" alt="Game Zone" class="nav-logo-img"></a>
     <ul class="nav-ul">
       <li><a href="#about">عن الشركة</a></li>
       <li><a href="#services">خدماتنا</a></li>
@@ -710,7 +724,7 @@ footer {
     <p class="hero-en">DIGITAL EXCELLENCE COMPANY</p>
     <p class="hero-ar">نبتكر تجارب رقمية استثنائية لمجتمع الجيمرز والمؤسسات — من الألعاب التفاعلية إلى حلول الذكاء الاصطناعي والأمن السيبراني</p>
     <div class="hero-btns">
-      <a href="#projects" class="btn-gold">🚀 استكشف مشاريعنا</a>
+      <a href="#projects" class="btn-gold">استكشف مشاريعنا</a>
       <a href="#contact"  class="btn-ghost">تواصل معنا ←</a>
     </div>
   </div>
@@ -795,7 +809,7 @@ footer {
         <span class="chip">ثقافة محلية</span>
         <span class="chip">جيل قادم</span>
       </div>
-      <a href="mailto:abdarahman10555@gmail.com?subject=أريد معرفة المزيد عن نموذج AI العربي&body=السلام عليكم،%0A%0Aأود الاطلاع على تفاصيل النموذج العربي القادم من Game Zone." class="ct-btn primary">📩 أخبرني عند الإطلاق</a>
+      <a href="mailto:abdarahman10555@gmail.com?subject=أريد معرفة المزيد عن نموذج AI العربي&body=السلام عليكم،%0A%0Aأود الاطلاع على تفاصيل النموذج العربي القادم من Game Zone." class="ct-btn primary">أخبرني عند الإطلاق</a>
     </div>
   </div>
 </div>
@@ -804,14 +818,14 @@ footer {
 <section id="services">
   <div class="sec-in">
     <div class="center-txt rv">
-      <div class="sec-tag" style="margin:0 auto 14px">⚙️ ما نقدمه</div>
+      <div class="sec-tag" style="margin:0 auto 14px">✦ ما نقدمه</div>
       <h2 class="sec-h2">خدماتنا <b>المتخصصة</b></h2>
       <p class="sec-p">من التسويق الرقمي إلى الأمن السيبراني — حلول شاملة تخدم مجتمع الجيمرز والمؤسسات الرقمية</p>
     </div>
     <div class="svc-grid">
 
       <div class="svc-card rv">
-        <div class="svc-icon" style="background:rgba(212,175,55,.1)">🎮</div>
+        <div class="svc-icon" style="background:rgba(212,175,55,.1)">▲</div>
         <div class="svc-title">خدمات مجتمع الجيمرز</div>
         <div class="svc-desc">تطوير تجارب ألعاب تفاعلية، بناء منصات تواصل مخصصة للجيمرز، تنظيم بطولات وأحداث رقمية، وإنشاء مجتمعات رقمية متفاعلة.</div>
         <div class="svc-chips">
@@ -899,7 +913,7 @@ footer {
 <section id="projects">
   <div class="sec-in">
     <div class="rv">
-      <div class="sec-tag">🚀 أعمالنا</div>
+      <div class="sec-tag">✦ أعمالنا</div>
       <h2 class="sec-h2">مشاريعنا <b>الرقمية</b></h2>
       <p class="sec-p">منظومة متكاملة من المنصات والأدوات — كل مشروع يمثل رؤيتنا في الإبداع والتميز</p>
     </div>
@@ -921,7 +935,7 @@ footer {
 
       <!-- Game Archive -->
       <div class="proj-card rv d1 tilt">
-        <div class="proj-banner" style="background:linear-gradient(135deg,#001a18,#003330)">📚</div>
+        <div class="proj-banner" style="background:linear-gradient(135deg,#001a18,#003330)">◇</div>
         <div class="proj-body">
           <div class="proj-tags">
             <span class="pt" style="color:#2ecc71;border-color:rgba(46,204,113,.3);background:rgba(46,204,113,.07)">موسوعة</span>
@@ -934,7 +948,7 @@ footer {
 
       <!-- The Last Save -->
       <div class="proj-card rv d2 tilt">
-        <div class="proj-banner" style="background:linear-gradient(135deg,#0c0018,#1c0038)">🎮</div>
+        <div class="proj-banner" style="background:linear-gradient(135deg,#0c0018,#1c0038)">◈</div>
         <div class="proj-body">
           <div class="proj-tags">
             <span class="pt" style="color:#9b59b6;border-color:rgba(155,89,182,.3);background:rgba(155,89,182,.07)">لعبة تفاعلية</span>
@@ -947,7 +961,7 @@ footer {
 
       <!-- GZ Chat -->
       <div class="proj-card rv d3 tilt">
-        <div class="proj-banner" style="background:linear-gradient(135deg,#001018,#002030)">💬</div>
+        <div class="proj-banner" style="background:linear-gradient(135deg,#001018,#002030)">▣</div>
         <div class="proj-body">
           <div class="proj-tags">
             <span class="pt" style="color:#3498db;border-color:rgba(52,152,219,.3);background:rgba(52,152,219,.07)">تواصل</span>
@@ -961,7 +975,7 @@ footer {
 
       <!-- Configurator -->
       <div class="proj-card rv d4 tilt">
-        <div class="proj-banner" style="background:linear-gradient(135deg,#1a1000,#2e1e00)">🎯</div>
+        <div class="proj-banner" style="background:linear-gradient(135deg,#1a1000,#2e1e00)">◆</div>
         <div class="proj-body">
           <div class="proj-tags">
             <span class="pt" style="color:#d4af37;border-color:rgba(212,175,55,.3);background:rgba(212,175,55,.07)">أداة ذكاء</span>
@@ -1057,7 +1071,7 @@ footer {
     </div>
     <div class="why-grid">
       <div class="why-card rv">
-        <div class="why-ico">🌐</div>
+        <div class="why-ico">◉</div>
         <div>
           <div class="why-title">خبرة في السوق العربي</div>
           <div class="why-desc">نفهم ثقافة الجيمرز العرب ونتحدث بلغتهم — منتجاتنا مصممة من الألف إلى الياء للجمهور العربي.</div>
@@ -1071,7 +1085,7 @@ footer {
         </div>
       </div>
       <div class="why-card rv d2">
-        <div class="why-ico">🎯</div>
+        <div class="why-ico">◆</div>
         <div>
           <div class="why-title">نتائج قابلة للقياس</div>
           <div class="why-desc">كل شيء نبنيه مرتبط بمؤشرات أداء واضحة — نقيس النجاح بالأرقام الحقيقية لا بالوعود.</div>
@@ -1102,7 +1116,7 @@ footer {
           </svg>
           GitHub
         </a>
-        <a href="https://61465.github.io/GAME-ZONE-CHAT/" target="_blank" rel="noopener" class="ct-btn ghost">💬 GZ Chat</a>
+        <a href="https://61465.github.io/GAME-ZONE-CHAT/" target="_blank" rel="noopener" class="ct-btn ghost">GZ Chat</a>
       </div>
     </div>
   </div>
@@ -1111,7 +1125,7 @@ footer {
 <!-- ══ FOOTER ══ -->
 <footer>
   <div class="foot-in">
-    <div class="foot-logo">GAME<em>ZONE</em></div>
+    <img src="assets/gz-logo.png" alt="Game Zone" class="foot-logo-img">
     <div class="foot-links">
       <a href="#about">عن الشركة</a>
       <a href="#services">خدماتنا</a>
