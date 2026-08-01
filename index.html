@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Game Zone — الشركة الرقمية</title>
 <meta name="description" content="Game Zone — شركة تقنية عربية متخصصة في تطوير منتجات الألعاب والذكاء الاصطناعي والأمن السيبراني">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="256x256" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/favicon.png">
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap');
 
@@ -360,13 +363,18 @@ section { padding:96px 5%; }
   box-shadow:0 26px 70px rgba(0,0,0,.5);
 }
 .proj-banner {
-  height:120px; display:flex;
-  align-items:center; justify-content:center;
-  font-size:3rem; position:relative; overflow:hidden;
+  height:180px; position:relative; overflow:hidden;
+  background:#0a0a0a;
 }
+.proj-banner img {
+  width:100%; height:100%; object-fit:cover;
+  display:block;
+  transition:transform .6s ease;
+}
+.proj-card:hover .proj-banner img { transform:scale(1.06); }
 .proj-banner::after {
-  content:''; position:absolute; inset:0;
-  background:rgba(0,0,0,.18);
+  content:''; position:absolute; inset:0; pointer-events:none;
+  background:linear-gradient(180deg,rgba(0,0,0,0) 60%,rgba(0,0,0,.35) 100%);
 }
 .proj-body { padding:22px; }
 .proj-tags { display:flex; gap:7px; margin-bottom:11px; }
@@ -921,7 +929,7 @@ footer {
 
       <!-- Golden Arena 518 -->
       <div class="proj-card rv tilt">
-        <div class="proj-banner" style="background:linear-gradient(135deg,#1a0a00,#3a1e00)">⚔️</div>
+        <div class="proj-banner"><img src="assets/projects/golden-arena-518.jpg" alt="Golden Arena 518" loading="lazy"></div>
         <div class="proj-body">
           <div class="proj-tags">
             <span class="pt" style="color:#d4af37;border-color:rgba(212,175,55,.3);background:rgba(212,175,55,.07)">منصة ألعاب</span>
@@ -935,7 +943,7 @@ footer {
 
       <!-- Game Archive -->
       <div class="proj-card rv d1 tilt">
-        <div class="proj-banner" style="background:linear-gradient(135deg,#001a18,#003330)">◇</div>
+        <div class="proj-banner"><img src="assets/projects/game-zone-archive.jpg" alt="Game Zone Archive" loading="lazy"></div>
         <div class="proj-body">
           <div class="proj-tags">
             <span class="pt" style="color:#2ecc71;border-color:rgba(46,204,113,.3);background:rgba(46,204,113,.07)">موسوعة</span>
@@ -948,7 +956,7 @@ footer {
 
       <!-- The Last Save -->
       <div class="proj-card rv d2 tilt">
-        <div class="proj-banner" style="background:linear-gradient(135deg,#0c0018,#1c0038)">◈</div>
+        <div class="proj-banner"><img src="assets/projects/the-last-save.jpg" alt="The Last Save" loading="lazy"></div>
         <div class="proj-body">
           <div class="proj-tags">
             <span class="pt" style="color:#9b59b6;border-color:rgba(155,89,182,.3);background:rgba(155,89,182,.07)">لعبة تفاعلية</span>
@@ -961,7 +969,7 @@ footer {
 
       <!-- GZ Chat -->
       <div class="proj-card rv d3 tilt">
-        <div class="proj-banner" style="background:linear-gradient(135deg,#001018,#002030)">▣</div>
+        <div class="proj-banner"><img src="assets/projects/gz-chat-pro.jpg" alt="GZ Chat Pro" loading="lazy"></div>
         <div class="proj-body">
           <div class="proj-tags">
             <span class="pt" style="color:#3498db;border-color:rgba(52,152,219,.3);background:rgba(52,152,219,.07)">تواصل</span>
@@ -975,7 +983,7 @@ footer {
 
       <!-- Configurator -->
       <div class="proj-card rv d4 tilt">
-        <div class="proj-banner" style="background:linear-gradient(135deg,#1a1000,#2e1e00)">◆</div>
+        <div class="proj-banner"><img src="assets/projects/golden-arena-configurator.jpg" alt="Golden Arena Configurator" loading="lazy"></div>
         <div class="proj-body">
           <div class="proj-tags">
             <span class="pt" style="color:#d4af37;border-color:rgba(212,175,55,.3);background:rgba(212,175,55,.07)">أداة ذكاء</span>
@@ -988,7 +996,7 @@ footer {
 
       <!-- Waraq -->
       <div class="proj-card rv tilt">
-        <div class="proj-banner" style="background:linear-gradient(135deg,#001c0a,#003514)">📖</div>
+        <div class="proj-banner"><img src="assets/projects/waraq-reader.jpg" alt="Waraq Reader" loading="lazy"></div>
         <div class="proj-body">
           <div class="proj-tags">
             <span class="pt" style="color:#2ecc71;border-color:rgba(46,204,113,.3);background:rgba(46,204,113,.07)">تعليم</span>
